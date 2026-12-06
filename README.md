@@ -15,7 +15,8 @@
 </p>
 
 <p align="center">
-  <sub>Signed and notarized by Apple&nbsp;&nbsp;·&nbsp;&nbsp;Runs on the Claude, ChatGPT, Cursor or Gemini plan you already pay for&nbsp;&nbsp;·&nbsp;&nbsp;Open source</sub>
+  <sub>Signed and notarized by Apple&nbsp;&nbsp;·&nbsp;&nbsp;Runs on the Claude, ChatGPT, Cursor or Gemini plan you already pay for&nbsp;&nbsp;·&nbsp;&nbsp;Open source</sub><br>
+  <sub>On Windows? <a href="#windows-public-beta">Try the public beta</a></sub>
 </p>
 
 <br>
@@ -107,6 +108,22 @@ Already signed in to one of these? Plip finds it.
 
 Updates install themselves. Something broken? Click the bug icon in Settings or **Report a bug** in the menu bar, or
 [open an issue](https://github.com/hussainn7/plip-oss/issues).
+
+### Windows (public beta)
+
+- Windows 10 or 11, 64-bit
+- Install or update, in PowerShell (no administrator needed):
+  ```powershell
+  irm https://raw.githubusercontent.com/hussainn7/plip-oss/main/install.ps1 | iex
+  ```
+- Or download `Plip-Setup-<version>.exe` from [the latest beta](https://github.com/hussainn7/plip-oss/releases)
+  - "Windows protected your PC" → **More info** → **Run anyway**
+- Hold <kbd>Ctrl</kbd> <kbd>Win</kbd>, ask, let go
+- Updates itself to new betas
+- Beta limits:
+  - Smart App Control (if it's on) blocks it
+  - Can't see or type into windows running as administrator
+- Something broke? [Open an issue](https://github.com/hussainn7/plip-oss/issues)
 
 <br>
 
